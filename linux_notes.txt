@@ -1,0 +1,130 @@
+#print current working directory
+dileep@DESKTOP-AJK2VM0:~$ pwd
+/home/dileep
+dileep@DESKTOP-AJK2VM0:~$ ls
+20}  abc.txt  anil  dir1  dir15  dir17  dir19  dir20  dir4  dir6  dir8  python
+dileep@DESKTOP-AJK2VM0:~$ ls -l
+total 48
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:26 20}
+-rw-r--r-- 1 dileep dileep  108 Nov  1 05:58 abc.txt
+drwxr-xr-x 2 dileep dileep 4096 Oct 30 09:01 anil
+drwxr-xr-x 2 dileep dileep 4096 Oct 30 09:02 dir1
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir15
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir17
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir19
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir20
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir4
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir6
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir8
+drwxr-xr-x 2 dileep dileep 4096 Oct 30 17:23 python
+dileep@DESKTOP-AJK2VM0:~$ ll
+total 108
+drwxr-x--- 16 dileep dileep 4096 Nov  1 14:34 ./
+drwxr-xr-x  5 root   root   4096 Nov  3 08:41 ../
+-rw-------  1 dileep dileep 6037 Nov  3 09:23 .bash_history
+-rw-r--r--  1 dileep dileep  220 Feb 23  2026 .bash_logout
+-rw-r--r--  1 dileep dileep 3771 Feb 23  2026 .bashrc
+drwx------  2 dileep dileep 4096 Feb 23  2026 .cache/
+drwx------  5 dileep dileep 4096 Nov  1 05:45 .config/
+-rw-------  1 dileep dileep   20 Oct 30 12:09 .lesshst
+drwx------  3 dileep dileep 4096 Oct 30 16:56 .local/
+-rw-rw-r--  1 dileep dileep    0 Nov  4 05:15 .motd_shown
+-rw-r--r--  1 dileep dileep  807 Feb 23  2026 .profile
+-rw-------  1 dileep dileep   12 Oct 30 16:25 .python_history
+-rw-r--r--  1 dileep dileep    0 Feb 24  2026 .sudo_as_admin_successful
+-rw-------  1 dileep dileep 8598 Oct 31 08:22 .viminfo
+drwxr-xr-x  2 dileep dileep 4096 Nov  1 14:26 20}/
+-rw-r--r--  1 dileep dileep  108 Nov  1 05:58 abc.txt
+drwxr-xr-x  2 dileep dileep 4096 Oct 30 09:01 anil/
+drwxr-xr-x  2 dileep dileep 4096 Oct 30 09:02 dir1/
+drwxr-xr-x  2 dileep dileep 4096 Nov  1 14:13 dir15/
+drwxr-xr-x  2 dileep dileep 4096 Nov  1 14:13 dir17/
+drwxr-xr-x  2 dileep dileep 4096 Nov  1 14:13 dir19/
+drwxr-xr-x  2 dileep dileep 4096 Nov  1 14:13 dir20/
+drwxr-xr-x  2 dileep dileep 4096 Nov  1 14:13 dir4/
+drwxr-xr-x  2 dileep dileep 4096 Nov  1 14:13 dir6/
+drwxr-xr-x  2 dileep dileep 4096 Nov  1 14:13 dir8/
+drwxr-xr-x  2 dileep dileep 4096 Oct 30 17:23 python/
+dileep@DESKTOP-AJK2VM0:~$ ls
+20}  abc.txt  anil  dir1  dir15  dir17  dir19  dir20  dir4  dir6  dir8  python
+dileep@DESKTOP-AJK2VM0:~$ ls -t
+20}  dir19  dir20  dir17  dir15  dir8  dir6  dir4  abc.txt  python  dir1  anil
+dileep@DESKTOP-AJK2VM0:~$ ls -tr
+anil  dir1  python  abc.txt  dir4  dir6  dir8  dir15  dir17  dir20  dir19  20}
+dileep@DESKTOP-AJK2VM0:~$ ls -a
+.              .bash_logout  .config   .motd_shown      .sudo_as_admin_successful  abc.txt  dir15  dir20  dir8
+..             .bashrc       .lesshst  .profile         .viminfo                   anil     dir17  dir4   python
+.bash_history  .cache        .local    .python_history  20}                        dir1     dir19  dir6
+dileep@DESKTOP-AJK2VM0:~$ ls -A
+.bash_history  .cache    .local       .python_history            20}      dir1   dir19  dir6
+.bash_logout   .config   .motd_shown  .sudo_as_admin_successful  abc.txt  dir15  dir20  dir8
+.bashrc        .lesshst  .profile     .viminfo                   anil     dir17  dir4   python
+dileep@DESKTOP-AJK2VM0:~$ ls -l-t-r
+ls: invalid option -- '-'
+Try 'ls --help' for more information.
+dileep@DESKTOP-AJK2VM0:~$ ls -l-t
+ls: invalid option -- '-'
+Try 'ls --help' for more information.
+dileep@DESKTOP-AJK2VM0:~$ ls -l-t
+ls: invalid option -- '-'
+Try 'ls --help' for more information.
+dileep@DESKTOP-AJK2VM0:~$ ls -t -r
+anil  dir1  python  abc.txt  dir4  dir6  dir8  dir15  dir17  dir20  dir19  20}
+dileep@DESKTOP-AJK2VM0:~$ ls -t -r -l
+total 48
+drwxr-xr-x 2 dileep dileep 4096 Oct 30 09:01 anil
+drwxr-xr-x 2 dileep dileep 4096 Oct 30 09:02 dir1
+drwxr-xr-x 2 dileep dileep 4096 Oct 30 17:23 python
+-rw-r--r-- 1 dileep dileep  108 Nov  1 05:58 abc.txt
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir4
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir6
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir8
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir15
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir17
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir20
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:13 dir19
+drwxr-xr-x 2 dileep dileep 4096 Nov  1 14:26 20}
+dileep@DESKTOP-AJK2VM0:~$ ls -F
+20}/  abc.txt  anil/  dir1/  dir15/  dir17/  dir19/  dir20/  dir4/  dir6/  dir8/  python/
+dileep@DESKTOP-AJK2VM0:~$ ls -f
+.motd_shown  .lesshst      anil           .cache  python    dir19                      .bashrc  .      .python_history
+.config      .bash_logout  .bash_history  dir20   .viminfo  .sudo_as_admin_successful  .local   dir6   .profile
+abc.txt      20}           dir17          dir1    dir8      dir4                       ..       dir15
+dileep@DESKTOP-AJK2VM0:~$ ls -i
+17844 20}       3781 anil  17513 dir15  17819 dir19  14549 dir4  14563 dir8
+14543 abc.txt   3777 dir1  17817 dir17  17820 dir20  14552 dir6  10903 python
+dileep@DESKTOP-AJK2VM0:~$ ls -R
+.:
+20}  abc.txt  anil  dir1  dir15  dir17  dir19  dir20  dir4  dir6  dir8  python
+
+./20}:
+
+./anil:
+
+./dir1:
+anil.txt
+
+./dir15:
+
+./dir17:
+
+./dir19:
+
+./dir20:
+
+./dir4:
+
+./dir6:
+
+./dir8:
+
+./python:
+anil.py  anil.py.save
+dileep@DESKTOP-AJK2VM0:~$ ls -h
+20}  abc.txt  anil  dir1  dir15  dir17  dir19  dir20  dir4  dir6  dir8  python
+dileep@DESKTOP-AJK2VM0:~$ ls -s
+total 48
+4 20}  4 abc.txt  4 anil  4 dir1  4 dir15  4 dir17  4 dir19  4 dir20  4 dir4  4 dir6  4 dir8  4 python
+dileep@DESKTOP-AJK2VM0:~$ ls -h
+20}  abc.txt  anil  dir1  dir15  dir17  dir19  dir20  dir4  dir6  dir8  python
+dileep@DESKTOP-AJK2VM0:~$
